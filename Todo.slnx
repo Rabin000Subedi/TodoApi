@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Application/">
+    <Project Path="Todo.Application/Todo.Application.csproj" Id="5698d3c8-28f0-4b89-ba2c-16f096c3d3c6" />
+  </Folder>
+  <Folder Name="/src/Domain/">
+    <Project Path="Todo.Domain/Todo.Domain.csproj" Id="468ff4e0-0b58-4e68-b60b-0bb5cd3c17a6" />
+  </Folder>
+  <Folder Name="/src/External/">
+    <Project Path="EmailService/EmailService.csproj" Id="ba810f03-a895-4d53-8f70-c86fba07f248" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="Todo.Infrastructure/Todo.Infrastructure.csproj" Id="c8cc92f9-c58d-47f4-84cf-4f04e2720c55" />
+  </Folder>
+  <Folder Name="/src/Presentation/">
+    <Project Path="Email.API/Email.API.csproj" Id="103eb834-a90e-4d30-a393-dcb340450b0b" />
+    <Project Path="Todo.API/Todo.API.csproj" />
+  </Folder>
+</Solution>
